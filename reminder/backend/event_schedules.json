@@ -1,0 +1,65 @@
+{
+  "fetch_timestamp": "2025-10-11T16:40:08.000091",
+  "total_events": 2,
+  "queries_processed": [
+    "can you tell me about the next f1 grand prix race"
+  ],
+  "events_by_query": {
+    "can you tell me about the next f1 grand prix race": [
+      {
+        "event_name": "United States Grand Prix",
+        "date": "2025-10-18",
+        "time": "14:00",
+        "location": "United States",
+        "teams_or_participants": [],
+        "event_type": "sports",
+        "status": "scheduled",
+        "additional_info": "F1 Round 19 - FORMULA 1 MSC CRUISES UNITED STATES GRAND PRIX 2025",
+        "source_url": "https://www.formula1.com/en/racing/2025",
+        "source_title": "F1 Schedule 2025 - Official Calendar of Grand Prix Races",
+        "extracted_at": "2025-10-11T16:39:43.589670"
+      },
+      {
+        "event_name": "MSC Cruises United States GP",
+        "date": "2025-10-19",
+        "time": "15:00",
+        "location": "Circuit of the Americas",
+        "teams_or_participants": [],
+        "event_type": "sports",
+        "status": "scheduled",
+        "additional_info": "Formula 1 Grand Prix race - Main event at 3:00 PM local time",
+        "source_url": "https://www.espn.com/f1/schedule",
+        "source_title": "F1 Calendar",
+        "extracted_at": "2025-10-11T16:39:57.555591"
+      }
+    ]
+  },
+  "all_events": [
+    {
+      "event_name": "United States Grand Prix",
+      "date": "2025-10-18",
+      "time": "14:00",
+      "location": "United States",
+      "teams_or_participants": [],
+      "event_type": "sports",
+      "status": "scheduled",
+      "additional_info": "F1 Round 19 - FORMULA 1 MSC CRUISES UNITED STATES GRAND PRIX 2025",
+      "source_url": "https://www.formula1.com/en/racing/2025",
+      "source_title": "F1 Schedule 2025 - Official Calendar of Grand Prix Races",
+      "extracted_at": "2025-10-11T16:39:43.589670"
+    },
+    {
+      "event_name": "MSC Cruises United States GP",
+      "date": "2025-10-19",
+      "time": "15:00",
+      "location": "Circuit of the Americas",
+      "teams_or_participants": [],
+      "event_type": "sports",
+      "status": "scheduled",
+      "additional_info": "Formula 1 Grand Prix race - Main event at 3:00 PM local time",
+      "source_url": "https://www.espn.com/f1/schedule",
+      "source_title": "F1 Calendar",
+      "extracted_at": "2025-10-11T16:39:57.555591"
+    }
+  ]
+}
