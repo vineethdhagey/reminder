@@ -41,7 +41,7 @@ Integration: Pipedream webhooks
 ## Project structure
 
 ```
-reminderbot/
+reminder/
   backend/
     app.py            EventScheduleFetcher: search, scrape, extract, timezone
     api_server.py     Flask API used by the frontend
@@ -51,7 +51,7 @@ reminderbot/
   src/
     app/              Next.js pages and API routes
     components/       Chatbot UI
-  screenshots/
+  images/
 ```
 
 ## Getting started
