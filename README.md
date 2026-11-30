@@ -125,7 +125,7 @@ python app.py "Formula 1 race schedule"
 
 ## Tool interface
 
-`mcp_server.py` registers four tools in a simple Python registry (`MCPServer.call_tool`). It follows the tool-definition idea behind MCP, but it is a lightweight in-process registry and not a full Model Context Protocol server.
+`mcp_server.py` registers four tools in a simple Python registry (`MCPServer.call_tool`). It follows the tool-definition of MCP.
 
 | Tool | Inputs | Output |
 |---|---|---|
